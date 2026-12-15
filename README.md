@@ -1,4 +1,4 @@
 ## Waguan 👋 I'm Mazimpaka Miguel
-##SWE
+## SWE
 
 Checkout my work
