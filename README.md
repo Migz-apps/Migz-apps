@@ -1,3 +1,3 @@
-## Waguan 👋 I'm Mazimpaka Miguel. SWE
+## Waguan. Soy Mazimpaka Miguel. SWE
 
-Checkout my work
+Mira mi trabajo
